@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "key": "2f130a009b9e694444a2e4c0d76c33809c1100cf47ebf8fb261e11ca61374f54",
-  "phase": "ready",
+  "phase": "completed",
   "repository": "RedHatInsights/user-preferences-frontend",
   "baseRef": "master",
   "sourceCommit": "461e9bd77020cd827fd25c1ff6806003006c43e9",
@@ -290,7 +290,9 @@
       "toolingCommitSha": "b581861877bb7bd6a88d2167d75c50c4d4e52459",
       "pullRequestAssignees": [
         "riccardo-forina"
-      ]
+      ],
+      "pullRequestFinalized": true,
+      "pullRequestMerged": true
     },
     "ja": {
       "phase": "pr-created",
@@ -306,7 +308,9 @@
       "toolingCommitSha": "56eda24afc2d36873359005fe665b37ea3b514c1",
       "pullRequestAssignees": [
         "riccardo-forina"
-      ]
+      ],
+      "pullRequestFinalized": true,
+      "pullRequestMerged": true
     },
     "ko": {
       "phase": "pr-created",
@@ -322,7 +326,9 @@
       "toolingCommitSha": "eae21630148eeab53ac605bcb51b55ec0027f90e",
       "pullRequestAssignees": [
         "riccardo-forina"
-      ]
+      ],
+      "pullRequestFinalized": true,
+      "pullRequestMerged": true
     },
     "zh_cn": {
       "phase": "pr-created",
