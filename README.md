@@ -155,7 +155,7 @@ Git hooks will automatically check your code before commits and pushes.
 
 - **Unit tests**: Jest + React Testing Library
 - **Visual testing**: Storybook + Chromatic
-- Run `npm test` to execute tests locally
+- Run `npm run storybook` to execute tests locally
 
 ## Related Documentation
 
