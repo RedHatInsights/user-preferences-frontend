@@ -11,7 +11,7 @@ export { instance };
 import getUserConfigSubscriptions from '@redhat-cloud-services/notifications-client/v3/UserConfigResourceV3GetSubscriptions';
 import updateUserConfigSubscriptions from '@redhat-cloud-services/notifications-client/v3/UserConfigResourceV3UpdateSubscriptions';
 
-import { APIFactory } from '@redhat-cloud-services/javascript-clients-shared/dist/utils';
+import { APIFactory } from '@redhat-cloud-services/javascript-clients-shared';
 
 const NOTIFICATIONS_V3_API_BASE = '/api/notifications/v3';
 
